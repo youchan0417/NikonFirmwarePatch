@@ -1,8 +1,8 @@
-> 当前四组版本 v0.5.1 的机身测试范围见[验证记录](validation.md)。本文按功能列出实际限制。
+> 已发布的四组版本 v0.5.1 的机身测试范围见[验证记录](validation.md)。当前源码另增 `recording-limit`，已实测确认连续录制可超过 125 分钟。本文按功能列出实际限制。
 
 # 已知问题与功能限制 / Known issues and feature limits
 
-适用于基于官方 Nikon Z8 C 3.11 的当前四组版本 v0.5.1；历史公开版本限制保留具体版本号。以下列出当前实现中已确认的问题和明确的功能限制；操作方法见各功能指南，验证记录见[当前版本验证](validation.md)。
+适用于基于官方 Nikon Z8 C 3.11 的已发布四组版本 v0.5.1；历史公开版本限制保留具体版本号。当前源码另提供 `recording-limit` 功能组。以下列出当前实现中已确认的问题和明确的功能限制；操作方法见各功能指南，验证记录见[当前版本验证](validation.md)。
 
 ## Windows 工具包修订
 
@@ -78,7 +78,7 @@
 
 The original v0.3.0 can reject pre-capture, pixel-shift or open-gate builds on Windows with `Compiled patch source does not match the reviewed recipe`, even when `--check` passes. v0.3.0-r1 fixes path-separator comparison. Extract the complete revised toolkit into a fresh directory and build from official C 3.11 into a new output directory. Keep the recipes and hash checks intact. `--check` validates input compatibility; it is not a complete build check. See [issue #12](https://github.com/XinmiaoZhao/NikonFirmwarePatch/issues/12).
 
-Applies to the current four-group release, v0.5.1, built from official Nikon Z8 C 3.11. Historical limitations name their affected releases.
+Applies to the published four-group release v0.5.1, built from official Nikon Z8 C 3.11. The current source also provides the `recording-limit` feature group; a camera test confirmed continuous recording can continue beyond 125 minutes. Historical limitations name their affected releases.
 
 ### RAW capture and pre-capture
 
